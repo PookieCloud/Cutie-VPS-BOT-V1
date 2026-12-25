@@ -22,8 +22,8 @@ Run these commands as root on your VPS:
 
 ```
 apt update && apt install git -y
-git clone https://github.com/PookieCloud/NexoraNodes-VPS-BOT.git
-cd NexoraNodes-VPS-BOT
+git clone https://github.com/PookieCloud/Cutie-VPS-BOT-V1.git
+cd Cutie-VPS-BOT-V1
 chmod +x install.sh
 ./install.sh
 ```
